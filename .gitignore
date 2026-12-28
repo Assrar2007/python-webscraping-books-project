@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Local runtime store: regenerated from the committed seed snapshot.
+data/books.db
+data/*.db
+charts/
+
+# Secrets - never commit.
+.streamlit/secrets.toml
+.env

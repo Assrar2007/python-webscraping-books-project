@@ -1,0 +1,12 @@
+# Only the accent and font are pinned. Background and text colours are left to
+# Streamlit so the app follows the viewer's light/dark preference instead of
+# forcing one; the accent green meets WCAG AA contrast against both.
+[theme]
+primaryColor = "#2F6F4E"
+font = "sans serif"
+
+[server]
+headless = true
+
+[browser]
+gatherUsageStats = false

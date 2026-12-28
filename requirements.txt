@@ -1,7 +1,11 @@
-streamlit
-pandas
-requests
-beautifulsoup4
-matplotlib
-lxml
-xlsxwriter
+# Runtime dependencies for the Streamlit app and the scraping pipeline.
+# Upper bounds guard against the next major release changing behaviour.
+streamlit>=1.40,<2
+pandas>=2.1,<4
+numpy>=1.26,<3
+requests>=2.31,<3
+beautifulsoup4>=4.12,<5
+lxml>=5.1,<7
+altair>=5.3,<7
+SQLAlchemy>=2.0,<3
+XlsxWriter>=3.2,<4
